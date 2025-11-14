@@ -194,7 +194,7 @@
 			)
 		)
 		(property "Footprint" "airu_library:CONN06_533980671_MOL"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ea8fd768-b3ef-4432-b972-304cc46d6418")
@@ -206,7 +206,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/533980671?display=pdf"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d611f166-1b90-479a-8070-3eac0afcced1")
@@ -218,7 +218,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c77ebb3f-dd4f-455e-a087-3bd2cc37e7a7")
@@ -682,7 +682,7 @@
 			(uuid "cd8d5f90-f45c-4317-81ba-fe8109207b24")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "a6a619ac-a63c-4bb0-bfb8-a9f393a3b792")
 			(effects
@@ -870,7 +870,7 @@
 	(footprint "airu_library:MILLMAX_0364-0-15-01-13-27-10-0"
 		(layer "F.Cu")
 		(uuid "1daa743d-c95f-41f7-a4f4-a7c57fe06a1c")
-		(at 138.1 121.45)
+		(at 151.6 121.45)
 		(property "Reference" "J5"
 			(at -1 -2.9 0)
 			(unlocked yes)
@@ -975,7 +975,7 @@
 	(footprint "airu_library:MILLMAX_0364-0-15-01-13-27-10-0"
 		(layer "F.Cu")
 		(uuid "36e003b6-a280-47c8-bf86-997590b91026")
-		(at 123.6 121.45)
+		(at 110.1 121.45)
 		(property "Reference" "J2"
 			(at 0.8 -2.75 0)
 			(unlocked yes)
@@ -1080,7 +1080,7 @@
 	(footprint "airu_library:MILLMAX_0364-0-15-01-13-27-10-0"
 		(layer "F.Cu")
 		(uuid "4dd8844e-c471-4cb9-82c9-99cb5a64ec82")
-		(at 120.225 127.3017)
+		(at 113.475 127.3017)
 		(property "Reference" "J3"
 			(at -2.475 1.9983 0)
 			(unlocked yes)
@@ -1301,7 +1301,7 @@
 	(footprint "airu_library:MILLMAX_0364-0-15-01-13-27-10-0"
 		(layer "F.Cu")
 		(uuid "6482e836-a613-4290-a77d-24800ea07732")
-		(at 151.6 121.45)
+		(at 138.1 121.45)
 		(property "Reference" "J8"
 			(at 0.925 -2.75 0)
 			(unlocked yes)
@@ -1598,7 +1598,7 @@
 			(uuid "093bf554-b6f1-44d8-a2ae-1caa81da4106")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "633bb155-6db9-44c1-ae6f-f8383af3ada3")
 			(effects
@@ -1673,7 +1673,7 @@
 	(footprint "airu_library:MILLMAX_0364-0-15-01-13-27-10-0"
 		(layer "F.Cu")
 		(uuid "8de10e34-b70c-415b-a271-aa88cba1fa49")
-		(at 110.1 121.45)
+		(at 123.6 121.45)
 		(property "Reference" "J4"
 			(at -1.35 -2.675 0)
 			(unlocked yes)
@@ -1970,7 +1970,7 @@
 			(uuid "246437fa-9470-415b-baf4-bcab3328eeab")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "492e7562-f7e9-4926-92aa-a533a4d0efe3")
 			(effects
@@ -2045,7 +2045,7 @@
 	(footprint "airu_library:MILLMAX_0364-0-15-01-13-27-10-0"
 		(layer "F.Cu")
 		(uuid "d3ff771b-ef36-4bbd-ab52-a0aba56c3acd")
-		(at 148.225 127.3017)
+		(at 141.475 127.3017)
 		(property "Reference" "J7"
 			(at -2.675 2.2483 0)
 			(unlocked yes)
@@ -2398,7 +2398,7 @@
 			)
 		)
 		(property "Footprint" "airu_library:M08A"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "750248db-7d49-495d-a28d-6d98abf29561")
@@ -2411,7 +2411,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/gpn/lmp7721"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "51f41885-e068-4be9-8f58-2bce3bba44e8")
@@ -2424,7 +2424,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "fac6ba01-10b5-4b79-960c-14352672ee7a")
@@ -2884,7 +2884,7 @@
 			(uuid "de5881f7-2b48-4a91-82f0-6d60db87621f")
 		)
 		(fp_text user "*"
-			(at -2.7178 3.6068 360)
+			(at -2.7178 3.6068 0)
 			(layer "B.SilkS")
 			(uuid "4d5040fb-a88b-4307-8a84-0312cce22f69")
 			(effects
@@ -2935,7 +2935,7 @@
 			)
 		)
 		(fp_text user "*"
-			(at -2.7178 3.6068 360)
+			(at -2.7178 3.6068 0)
 			(layer "B.Fab")
 			(uuid "66da605b-2439-4414-abac-3790d3d7ffbd")
 			(effects
@@ -3037,7 +3037,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "7ffbde33-3de9-4d9d-beb6-91d38975d86e")
 			(effects
@@ -3049,7 +3049,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "f75aaed6-28a6-4042-8471-6bc5df6aff08")
 			(effects
@@ -3208,7 +3208,7 @@
 			(uuid "289debd5-46cd-4a82-9ef3-9e60a4ce191d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "6c5aedb0-6ae2-495d-a851-5f8c5aeeadce")
 			(effects
@@ -3602,7 +3602,7 @@
 		)
 		(fp_arc
 			(start -2.532739 1.573828)
-			(mid -2.627799 1.5)
+			(mid -2.627798 1.5)
 			(end -2.532739 1.426171)
 			(stroke
 				(width 0.1524)
@@ -4176,7 +4176,7 @@
 			)
 		)
 		(property "Footprint" "airu_library:M08A"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6d8eeb4c-af1f-4438-82a8-482557395461")
@@ -4189,7 +4189,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/gpn/lmp7721"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "05dadb83-720e-4967-9e5b-95d9e5206084")
@@ -4202,7 +4202,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "1b8c305a-d6bc-4df8-9dbc-176317ec9cef")
@@ -4675,7 +4675,7 @@
 			)
 		)
 		(fp_text user "*"
-			(at -2.7178 3.6068 360)
+			(at -2.7178 3.6068 0)
 			(layer "B.SilkS")
 			(uuid "c83c5b10-38a4-449b-9799-60f9ff811346")
 			(effects
@@ -4700,7 +4700,7 @@
 			)
 		)
 		(fp_text user "*"
-			(at -2.7178 3.6068 360)
+			(at -2.7178 3.6068 0)
 			(layer "B.Fab")
 			(uuid "51c5109e-3232-4058-bf3c-0e0e19e71437")
 			(effects
@@ -5691,7 +5691,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "fdc0d662-9b3f-42b3-b87b-9cc38e635ac1")
 			(effects
@@ -5703,7 +5703,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "3c99b126-d2ca-41be-a0f9-7eb62153ebfe")
 			(effects
@@ -5862,7 +5862,7 @@
 			(uuid "a12e869e-1c9c-474f-999c-237cbaf4171c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "6aa0ef5f-b197-40ea-8ad5-60e1040f9e18")
 			(effects
@@ -5910,7 +5910,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "f486a5dc-e16e-4c52-933d-5c698d8997e0")
 			(effects
@@ -5922,7 +5922,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "1152e803-fd51-46a7-8c05-7e2e328052ca")
 			(effects
@@ -6081,7 +6081,7 @@
 			(uuid "c496d484-9022-465b-b985-0219850d6601")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "3e0ac1ec-6bb7-4996-b186-f34529b905f7")
 			(effects
@@ -6348,7 +6348,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "5b7c55af-2a1c-462c-af4e-ab53285d088a")
 			(effects
@@ -6360,7 +6360,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "48cf5dfd-c3d4-4a30-a3af-0a4e061534de")
 			(effects
@@ -6519,7 +6519,7 @@
 			(uuid "e84d7564-a3c5-49b4-950f-918abd564671")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "ee8f5b75-7d93-48b0-9937-92c280edfb52")
 			(effects
@@ -7056,7 +7056,7 @@
 		(uuid "c83a0414-ee26-4e22-a707-a48bd7c76c57")
 		(at 129.9775 111.75)
 		(property "Reference" "U4"
-			(at -0.53 3.53 360)
+			(at -0.53 3.53 0)
 			(layer "B.SilkS")
 			(uuid "704d193e-7100-4fcb-90ba-31c0973954a1")
 			(effects
@@ -7068,7 +7068,7 @@
 			)
 		)
 		(property "Value" "MAX11614EEE_"
-			(at 7.09 -3.63 360)
+			(at 7.09 -3.63 0)
 			(layer "B.Fab")
 			(uuid "2d26686f-8ad8-4db0-bc19-f861c5fabe38")
 			(effects
@@ -7080,7 +7080,7 @@
 			)
 		)
 		(property "Footprint" "airu_library:SOP63P602X175-16N"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "bef4a39a-28cf-48bd-bab0-061548874685")
@@ -7093,7 +7093,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f43d3cc0-a0c7-4d91-8eec-e3d1e6ce03a9")
@@ -7106,7 +7106,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "5e6d61c8-2ad0-4e30-8808-7bf0393dd479")
@@ -8581,7 +8581,7 @@
 		)
 		(fp_arc
 			(start -2.532739 1.573828)
-			(mid -2.6278 1.499999)
+			(mid -2.627799 1.5)
 			(end -2.532739 1.426171)
 			(stroke
 				(width 0.1524)
